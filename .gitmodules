@@ -1,0 +1,6 @@
+[submodule "RepoMaster"]
+	path = RepoMaster
+	url = https://github.com/QuantaAlpha/RepoMaster.git
+[submodule "GitTaskBench"]
+	path = GitTaskBench
+	url = https://github.com/QuantaAlpha/GitTaskBench.git

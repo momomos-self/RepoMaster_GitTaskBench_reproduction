@@ -1,0 +1,6 @@
+.venvs
+.cache
+__pycache__
+bench_results
+repomaster_runs
+*_zh.py
